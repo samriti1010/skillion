@@ -1,0 +1,4 @@
+project_id = "ejbasddepnhhjaktpnrv"
+
+[functions.detect-ppe]
+verify_jwt = false
